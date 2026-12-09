@@ -106,7 +106,6 @@
       function initSubscribe(form) {
         const input = form.querySelector('.subscribe-input');
         const send  = form.querySelector('.subscribe-send');
-        const done  = form.querySelector('.subscribe-done');
 
         // size the input to its content, but never narrower than the placeholder plus enough
         // room that the gap after the text matches the gap before the mail icon (less the
@@ -132,27 +131,8 @@
         });
         autosize();
 
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();                 // no redirect
-          if (!input.checkValidity()) { input.reportValidity(); return; }
-          const email = input.value.trim();
-
-          fetch(form.action, {
-            method: 'POST',
-            mode: 'no-cors',                  // opaque response; signup still registers
-            body: new URLSearchParams({ email: email, embed: '1' })
-          }).catch(function () { /* opaque/no-cors: ignore */ });
-
-          // optimistic confirmation
-          input.hidden = true;
-          send.hidden  = true;
-          done.textContent = 'Thank you';
-          done.hidden = false;
-          form.classList.add('is-done');
-          try { localStorage.setItem('subscribed', '1'); } catch (err) {}
-          document.querySelectorAll('.subscribe-caption').forEach(function (c) { c.hidden = true; });
-          document.dispatchEvent(new CustomEvent('subscribed', { detail: { form: form } }));
-        });
+        // the form itself opens Substack's signup page in a new tab with the email filled in
+        // (GET to /subscribe?email=…); the reader presses Subscribe there and Substack confirms
       }
       window.initSubscribe = initSubscribe;
       document.querySelectorAll('form.subscribe').forEach(initSubscribe);

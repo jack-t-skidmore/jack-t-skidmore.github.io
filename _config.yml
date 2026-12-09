@@ -2,6 +2,8 @@ title: Jack Skidmore
 description: Essays, prayers, and projects from Jack Skidmore.
 baseurl: ""
 url: "https://jackskidmore.com"
+# Email signups go to this Substack publication (no trailing slash)
+substack_url: "https://jacktskidmore.substack.com"
 markdown: kramdown
 kramdown:
   input: GFM
