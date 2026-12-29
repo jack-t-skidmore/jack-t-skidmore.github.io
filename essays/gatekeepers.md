@@ -15,7 +15,7 @@ I will sort Mokyr’s heroes and villains into two categories: ideas and mechani
 
 Now his hero-mechanism. He describes most cultures before the Industrial Revolution as backward-looking. This makes it difficult for new ideas to proliferate. He proposes a mechanism that freed people in that time and place to adopt new useful knowledge:
 - A few impressive cultural entrepreneurs, particularly Francis Bacon and Isaac Newton, made the ideas high status
-- Because those ideas and scholars were high status, nation-states competed by offering scholars patroned positions with intellectual freedom and protections from other rulers and religious institutions
+- Because those ideas and scholars were high status, nation-states competed by offering scholars patroned positions with intellectual freedom protections from other rulers and religious institutions
 - Scholars made a name for themselves and created the opportunity to secure a patroned position by sharing knowledge across borders via the Republic of Letters
 
 Mokyr’s widely held villain-idea was that the world deteriorates. He calls these cultures backward-looking. Yesterday was better than today, and tomorrow will be even worse. Backward-looking cultures venerate old ideas. Since the past was better, the writings of ancient philosophers and religious texts are the source of truth and respected objects of study, and anything contradicting them is dangerous.
