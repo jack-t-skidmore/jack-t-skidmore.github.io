@@ -9,7 +9,7 @@ on every push to `main`. Pushing to `main` publishes, so don't push without Jack
   updates, newest first, with an email signup between each one. The newest 5 are built
   into the page; older ones are fetched as the reader scrolls (`_includes/feed-loader.html`).
   "Featured" is hand-picked: only change it when Jack asks.
-- **Writing (`writing.md`)**: Essays and Prayers side by side, then Updates and
+- **Writing (`writing.md`)**: Essays and Updates side by side, then Prayers and
   Projects. All lists are generated, so nothing there needs editing by hand.
 - **Welcome (`welcome.md`)**: Jack's intro letter for new visitors. Its "latest" link
   points at the newest update in the Home feed automatically.

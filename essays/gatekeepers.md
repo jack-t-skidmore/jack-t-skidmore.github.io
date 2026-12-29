@@ -5,7 +5,7 @@ date: 2026-06-25
 description: "How power shapes technological and political progress."
 ---
 
-Progress is humanity's triumph over the nature. Or so the story goes. What if progress is actually something we are subject to, rather than something we control? And if this is true, how do we direct progress where we need it most?
+Progress is humanity's triumph over nature. Or so the story goes. What if progress is actually something we are subject to, rather than something we control? And if this is true, how do we direct progress where we need it most?
 
 Let's begin with Mokyr's *A Culture of Growth*. He tells a compelling story explaining the unique cultural conditions that produced the Industrial Revolution in Europe. First, I will refactor his story into heroes and villains and use that lens to examine what causes progress. Then we will see if the exception proves the rule: why does political progress stagnate as technological progress compounds?
 
@@ -14,8 +14,8 @@ I will sort Mokyr’s heroes and villains into two categories: ideas and mechani
 > - "...the belief that power and government are there not to serve the rich and powerful but society at large." (p. 341)
 
 Now his hero-mechanism. He describes most cultures before the Industrial Revolution as backward-looking. This makes it difficult for new ideas to proliferate. He proposes a mechanism that freed people in that time and place to adopt new useful knowledge:
-- A few impressive cultural entrepreneurs, particularly, Francis Bacon and Isaac Newton, made the ideas high status
-- Because those ideas and scholars were high status, nation-states competed by offering scholars patroned positions with intellectual freedom protections from other rulers and religious institutions
+- A few impressive cultural entrepreneurs, particularly Francis Bacon and Isaac Newton, made the ideas high status
+- Because those ideas and scholars were high status, nation-states competed by offering scholars patroned positions with intellectual freedom and protections from other rulers and religious institutions
 - Scholars made a name for themselves and created the opportunity to secure a patroned position by sharing knowledge across borders via the Republic of Letters
 
 Mokyr’s widely held villain-idea was that the world deteriorates. He calls these cultures backward-looking. Yesterday was better than today, and tomorrow will be even worse. Backward-looking cultures venerate old ideas. Since the past was better, the writings of ancient philosophers and religious texts are the source of truth and respected objects of study, and anything contradicting them is dangerous.
@@ -31,7 +31,7 @@ Mokyr tells a clean story. Our valiant secular heroes overcome the narrow-minded
 The Bible is Christianity's source of truth. And if Christianity is backward-looking, we’d expect the content of the Bible to be backward-looking. However, Richard Middleton makes a sharp observation in *The Liberating Image*.[^2] He explains how kings in the ancient near east claimed to be gods, or the image of a god. This meant kings uniquely had that god’s authority to rule both people and nature. In this context Middleton re-examines the Hebrew Bible’s claim that all people are made in the image of God. He also highlights the significance of the command in Genesis 1:28 that humans are to "fill the earth and subdue it." All people are created in the image of God and have his delegated authority to rule the earth.
 
 We can transpose Middleton’s reading of Genesis into two pertinent observations mapping onto Mokyr’s hero-ideas:
-- **The knowledge of nature should be used to advance human conditions.** In Genesis, productive, creative, manipulation of the environment is the second direct command from God.
+- **The knowledge of nature should be used to advance human conditions.** In Genesis, productive, creative manipulation of the environment is the second direct command from God.
 - **Power should be used for the benefit of all people.** In Genesis, the responsibility to productively manipulate the environment, and presumably the associated benefits, are for all people. 
 
 The resonance is striking, and it poses a puzzle. If these ideas caused progress, then it follows that Christians or Jews reverently looking backwards on the Bible should have become forward-looking. Was this in fact what happened? Is Christianity the intellectual substrate that caused the Industrial Revolution in Europe and not China? Is Christianity a hero, and not the villain Mokyr suggests it is?
@@ -48,7 +48,7 @@ As the established authorities, gatekeepers have a lot of influence over the bel
 
 Let’s build out the game gatekeepers are playing. Gatekeepers must manage two contenders. The first are internal contenders, or the people they rule. For our purposes gatekeepers and their people make up a state. The second are external contenders, or other states.
 
-For most of human history, the primary tool gatekeepers use to manage external contenders are their internal contenders. If another state threatened their land, gatekeepers raised up an army, either to deter a conflict, or go to war. States' technology was not differentiated for the most part. The same armor, weapons, and chariots available to one state were available to the others. So, the salient variable gatekeepers influence is the number of people willing to join the army. And how do gatekeepers raise up people to join their army? By stewarding culture.[^3]
+For most of human history, the primary tool gatekeepers use to manage external contenders is their internal contenders. If another state threatened their land, gatekeepers raised up an army, either to deter a conflict, or go to war. States' technology was not differentiated for the most part. The same armor, weapons, and chariots available to one state were available to the others. So, the salient variable gatekeepers influence is the number of people willing to join the army. And how do gatekeepers raise up people to join their army? By stewarding culture.[^3]
 
 Let’s ground this claim by using the same definition Mokyr does; he uses Boyd and Richerson's (1985, p. 2) definition of culture:
 
@@ -74,7 +74,7 @@ Mokyr illustrates this dynamic by recounting the journey of Johann Joachim Beche
 
 Our gatekeeper lens illuminates this dynamic: it forced gatekeepers to tolerate new ideas for a prolonged period, and this yielded surprisingly useful knowledge and technologies. Technology amplifies the agency of its users. If external contenders use it, they now have an advantage. Firearms increase capacity on the battlefield. Medicine increases the number of healthy people available to join an army. Manufacturing amplifies anything you apply it to. Scientific precision makes it all legible. And so, gatekeepers must develop and distribute technology to the people if they want to keep up with other states.
 
-This is why the Industrial Revolution takes a long time to start, but once it does, it is highly contagious. It was non-obvious that culture had utility beyond its ordering capacity. China's relative stability and imperial assessment system was so effective it continued down the default, backward-looking path. It lacked the environment of competing states that forced Europe's hand. However, once the latent utility of culture for progress is discovered, adopting it becomes an existential necessity. Otherwise other states will out compete you in every way. This is why we see an explosion of industrialization and colonization sweep the globe: gatekeepers either pursued progress or were dominated by those that did.
+This is why the Industrial Revolution takes a long time to start, but once it does, it is highly contagious. It was non-obvious that culture had utility beyond its ordering capacity. China's relative stability and imperial assessment system were so effective it continued down the default, backward-looking path. It lacked the environment of competing states that forced Europe's hand. However, once the latent utility of culture for progress is discovered, adopting it becomes an existential necessity. Otherwise other states will outcompete you in every way. This is why we see an explosion of industrialization and colonization sweep the globe: gatekeepers either pursued progress or were dominated by those that did.
 
 
 
@@ -86,7 +86,7 @@ This is a clean story. Progress becomes useful to gatekeepers, starting a self-r
 
 Mokyr’s focus, the Industrial Revolution, is the birth of our first brother, technological progress. A parallel event, the Enlightenment, is the birth of political progress, our second brother. This makes sense. Mokyr’s heroes benefit both scientific and political thinkers. We learn to use nature to our benefit, and we begin actively managing power to our benefit.
 
-And progress becomes an existential necessity because it yields an advantage over external contenders. This observation is true for technological progress. Better use of nature is a clear exponential that does not retreat. The steam engine is never uninvented. Even the printing press, which can be used to quickly spread dangerous new ideas is never undone.[^5] Instead gatekeepers use the tools produced by technological progress to manage internal and external contenders. The printing press is used to amplify gatekeepers' account of reality.
+And progress becomes an existential necessity because it yields an advantage over external contenders. This observation is true for technological progress. Better use of nature is a clear exponential that does not retreat. The steam engine is never uninvented. Even the printing press, which can be used to quickly spread dangerous new ideas, is never undone.[^5] Instead gatekeepers use the tools produced by technological progress to manage internal and external contenders. The printing press is used to amplify gatekeepers' account of reality.
 
 The observation buckles when we examine political progress. The Enlightenment establishes a promising trajectory: property rights are established, separation of powers is instituted, and subjects become citizens. But political progress lapses in ways technological progress does not. Slavery is ended, but Jim Crow is established in its wake. The French revolt, but the system they establish is more brutal than the one they displace.
 
@@ -110,7 +110,7 @@ Here we see power masterfully steward gatekeepers, but not in the way we expect.
 
 Madison's error was the means, how he instituted the national bank: he ratified Hamilton's doctrine of implied powers, where the federal government can do anything reasonably connected to its constitutional powers, by appealing to precedent. The three branches accepted the bank, so regardless of how it was established it was now constitutional. But the bank wasn't the faction that would become too powerful. It was the federal government and Executive branch with this permanent, open-ended capacity. The doctrine of implied powers continually concentrates power, eating away at the ability to direct power where it would be most beneficial. Despite Madison's best intentions, state competition forced him to use means that undermined political progress, even though the end was good.[^11]
 
-This raises a question: is consistent political progress even possible? The answer is clear when we examine the engine of progress that creates new useful knowledge: the experiment, and where it is applied. Experiments are indiscriminately applied to technological problems. New knowledge is created and distributed, creating smooth, compounding, progress.
+This raises a question: is consistent political progress even possible? The answer is clear when we examine the engine of progress that creates new useful knowledge: the experiment, and where it is applied. Experiments are indiscriminately applied to technological problems. New knowledge is created and distributed, creating smooth, compounding progress.
 
 Experiments are selectively applied to politics. They are applied downward, where citizens are the object of experiment. Candidates use them to A/B test campaign messaging. They are used to evaluate voter behavior. The United States has 50 distinct political systems that are constantly trying variations of policies, speed limits, and school curricula. But experiments are not usually applied upward, where rulers and the structure they inhabit are the object of experiment. Despite the natural variation across 50 states, the laboratory is rarely pointed at the entity creating the policies. Would sunset clauses work better if you could only renew them once? Are legislative branches more effective with one, two, or three houses?[^12] Would a dedicated emergency branch of government stop the executive branch’s slow accumulation of power?
 
@@ -124,13 +124,13 @@ This takes us back to the Hebrew Bible’s claim that all people are made in the
 
 > “It desires to have you, but you must rule over it.”
 
-[^1]: One reason Christianity became backward-looking is because it enmeshed with Aristotelian philosophy, which is backward-looking. They enmeshed because Aristotelian thought was fashionable, and aspects rhymed with Christian doctrine. Examples of this enmeshment are the emphasis on God being impassible, just like Aristotle's unmoved mover, and the body and soul distinction; these are largely foreign to the Bible, but it is native to Aristotelian metaphysics. Aristotelian thought is backward-looking in that there are existing, eternal, forms that should be contemplated, or looked-back on. This is different from the Bible's command to “subdue the earth” which expects agency.
+[^1]: One reason Christianity became backward-looking is because it enmeshed with Aristotelian philosophy, which is backward-looking. They enmeshed because Aristotelian thought was fashionable, and aspects rhymed with Christian doctrine. Examples of this enmeshment are the emphasis on God being impassible, just like Aristotle's unmoved mover, and the body and soul distinction; these are largely foreign to the Bible, but they are native to Aristotelian metaphysics. Aristotelian thought is backward-looking in that there are existing, eternal, forms that should be contemplated, or looked-back on. This is different from the Bible's command to “subdue the earth” which expects agency.
 
-[^2]: Richard Middleton is a bible scholar most known for his work on the Image of God.
+[^2]: Richard Middleton is a Bible scholar most known for his work on the Image of God.
 
 [^3]: Today we'd also point to medicine and education as levers that boost the quality and quantity of human capital, but at the time there weren't reliable methods to manage these levers. For example, vaccines did not protect against plagues, and widely available education was a distraction from the important work of growing food. And there was no signal that investing in either of these fields would yield any mechanistic improvement, and so you were better off stewarding the people that survived to adulthood.
 
-[^4]: Here I define power as gatekeepers' agency used to maintain their position. More specifically I am referring to the cycle of agency being used to further increase agency. This creates a feedback loop of self referential agency, where one entity gains agency at the expense of others. I am working on a series of essays this topic; [HERE](/essays/power-part-1) is part 1.
+[^4]: Here I define power as gatekeepers' agency used to maintain their position. More specifically I am referring to the cycle of agency being used to further increase agency. This creates a feedback loop of self referential agency, where one entity gains agency at the expense of others. I am working on a series of essays on this topic; [HERE](/essays/power-part-1) is part 1.
 
 [^5]: A few gatekeepers have tried, such as Pope Paul IV with the institution of [Index Librorum Prohibitorum](https://en.wikipedia.org/wiki/Index_Librorum_Prohibitorum), or China with their version of the internet. But China still uses the internet, and the Catholic Church may have gone as far as using AI to help write [an encyclical](https://linch.substack.com/p/claude-author-of-the-humanitas)... about AI.
 
@@ -142,7 +142,7 @@ This takes us back to the Hebrew Bible’s claim that all people are made in the
 
 [^9]: It is worth noting that Madison was terrified of pure democracy. In this regard he was a true gatekeeper, and thus we have the [Electoral College](https://en.wikipedia.org/wiki/United_States_Electoral_College).
 
-[^10]: [Kara Dimitruk and Ben Southwood](https://worksinprogress.co/issue/how-abolishing-the-stakeholder-state-caused-the-industrial-revolution/) explain how the distributed power prevents progress with vetocracy, and how the Glorious Revolution overcame this by working to benefit incumbents... said another way, by making it beneficial for gatekeepers.
+[^10]: [Kara Dimitruk and Ben Southwood](https://worksinprogress.co/issue/how-abolishing-the-stakeholder-state-caused-the-industrial-revolution/) explain how distributed power prevents progress with vetocracy, and how the Glorious Revolution overcame this by working to benefit incumbents... said another way, by making it beneficial for gatekeepers.
 
 [^11]: Political progress is a two front problem: how to balance individual rights and the greater good. Institutional manifestations of Communism and Nazism pursue the greater good by any means. NIMBYism clearly inhibits what is good. Both are errors. Learning to fight power's natural gravity and do this better is political progress.
 

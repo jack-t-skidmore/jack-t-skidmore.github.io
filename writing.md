@@ -6,7 +6,7 @@ description: "Jack's essays on how people coordinate to accomplish goals. Prayer
 ---
 
 <div class="writing-columns">
-{% assign sections = "essays,prayers,updates" | split: "," %}
+{% assign sections = "essays,updates,prayers" | split: "," %}
 {% for section in sections %}
   {% assign dir = '/' | append: section | append: '/' %}
   {% assign items = site.pages | where_exp: "p", "p.path contains section" | where_exp: "p", "p.url != dir" | where_exp: "p", "p.date" | where_exp: "p", "p.exclude != true" | sort: "date" | reverse %}
