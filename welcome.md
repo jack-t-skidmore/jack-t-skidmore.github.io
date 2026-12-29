@@ -11,7 +11,7 @@ description: "Jack Skidmore thinks about how people coordinate to accomplish goa
 
 Hello!
 
-My name is Jack, I live in Lansing, MI, and I am curious about how people coordinate to accomplish goals. This is what I work on and write about. My main focus these days is [Eudo](/projects/eudo/); our goal is to help more organizations run experiments. 
+My name is Jack, I live in Lansing, MI, and I am curious about how people coordinate to accomplish goals. This is what I work on and write about. My main focus these days is [Eudo](/projects/eudo/); its goal is to help organizations run more experiments. 
 
 This website is where I think out loud about whatever interests me. Having a place to share my thoughts helps me complete them. A few notes:
 - I send ~quarterly email updates on what I've been working on. In the [latest]({{ latest_update_link }}) update I frame  work as a status asset building on Clara Collier's ['After Work, We'll Have Each Other,'](https://asteriskmag.com/issues/15/after-work-we-ll-have-each-other) share my experience cold emailing [John List](https://x.com/Econ_4_Everyone), and tell a story about how I accidentally got a $10K experience for free.
