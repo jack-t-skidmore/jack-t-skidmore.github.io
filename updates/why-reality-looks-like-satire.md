@@ -3,10 +3,6 @@ layout: page
 title: Why reality looks like satire
 date: 2027-01-01
 description: "Jack thinks through why reality is full of almost satirical outcomes, and why organizations don't run more experiments."
-# Hidden until the email goes out. Delete the next three lines to publish.
-exclude: true
-noindex: true
-sitemap: false
 ---
 
 Hello!
