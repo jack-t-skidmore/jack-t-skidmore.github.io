@@ -71,7 +71,7 @@ Unfortunately, we couldn't find anything. I started to call an Uber when the bar
 
 Despite the damage to my car, the whole experience delighted me. These barbers were completely free to use simple human sense and give their customer a ride — something that they almost certainly would not have done if they worked for Great Clips.
 
-That's all for now — as always, I’d love to chat, so please reply to start a conversation! If this was forwarded to you, you can sign up for these ~quarterly updates by clicking the link below, or typing your email into the box on [jackskidmore.com](https://jackskidmore.com/). The next update will go out in Q2 2027!
+That's all for now — as always, I’d love to chat, so please reply to start a conversation! **If this was forwarded to you**, you can sign up for these ~quarterly updates by clicking the link below, or typing your email into the box on [jackskidmore.com](https://jackskidmore.com/). The next update will go out in Q2 2027!
 
 Best<br>
 Jack
