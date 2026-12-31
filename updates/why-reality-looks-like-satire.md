@@ -32,14 +32,14 @@ Her characters are so fantastic that her critique almost seems aimed at straw me
 
 You'll rarely encounter a person that embodies an ideology the way O'Connor's characters do, but somehow, individuals end up complicit in the production of these almost satirically grotesque horrors, even though they would strongly object if presented a clean choice. How does this happen? How are we goaded into transforming our reality into the straw men's satire, even though nobody thinks the outcome is good?
 
-My pet term for this phenomenon is "goal capture," and it works like this:
+My pet term for this phenomenon is "goal capture,"[^1] and it works like this:
 
 - It isn't usually individuals presented with clean choices that bring about caricatured outcomes; it takes an institution, or an ecosystem of institutions.
 - Usually these institutions are animated by a set of incentives that propel the individuals toward the institution's goal.
 - Sometimes the incentives don't work as intended and institutions abandon simple human sense; sometimes this is in pursuit of their goal, like religions protecting a gifted evangelist, and other times the incentives actually work against the goal, like with the Soviet Union.
 - Each person participates by following their local incentives, but is cut off from the bigger picture.
 
-"Goal capture" has been with us for a long time and has gone by other names, including by the name idolatry. And the Judeo-Christian tradition has a nuanced perspective — Israel is supposed to worship God, and a close reading of the Torah shows how that is largely worked out by tangibly loving people. Idolatry is when they instead worship other gods, and the narrative suggests this leads to senseless, anti-human actions, most poignantly demonstrated in human sacrifice.[^1]
+"Goal capture" has been with us for a long time and has gone by other names, including by the name idolatry. And the Judeo-Christian tradition has a nuanced perspective — Israel is supposed to worship God, and a close reading of the Torah shows how that is largely worked out by tangibly loving people. Idolatry is when they instead worship other gods, and the narrative suggests this leads to senseless, anti-human actions, most poignantly demonstrated in human sacrifice.[^2]
 
 With this lens, O'Connor's startling figures come into focus — they might be caricatures, even straw men, but unfortunately they get us to follow their logic instead of sticking to simple human sense. If we take human flourishing as the end goal, something has probably gone wrong if we're sacrificing it — and we should be particularly careful if the sacrifice is made in the name of some grand utilitarian scheme to make things better in the long run. As C.S. Lewis said:
 
@@ -72,4 +72,6 @@ That's all for now — as always, I’d love to chat, so please reply to start a
 Best<br>
 Jack
 
-[^1]: The Bible is very critical of Israel — at one point they get it so backwards a judge sacrifices his daughter to Yahweh, but the narrative paints this as a major failure.
+[^1]: I probably got some of this from a [Plain English podcast](https://open.spotify.com/episode/3gfxCdilL0Re4djsE3jsb0) with C. Thi Nguyen who writes about "[value capture](https://philarchive.org/archive/NGUVCH)." It connected right into some of my thoughts around idolatry that are inspired by [Walter Wink's](https://en.wikipedia.org/wiki/Walter_Wink) work.
+
+[^2]: The Bible is very critical of Israel — at one point they get it so backwards a judge sacrifices his daughter to Yahweh, but the narrative paints this as a major failure.
