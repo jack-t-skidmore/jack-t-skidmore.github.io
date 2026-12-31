@@ -12,7 +12,7 @@ on every push to `main`. Pushing to `main` publishes, so don't push without Jack
 - **Writing (`writing.md`)**: Essays and Updates side by side, then Prayers and
   Projects. All lists are generated, so nothing there needs editing by hand.
 - **Welcome (`welcome.md`)**: Jack's intro letter for new visitors. Its "latest" link
-  points at the newest update in the Home feed automatically.
+  goes to Home, where the newest update is always on top.
 
 **Jack's words are his own.** Don't reword, tidy or "improve" anything he has written
 (updates, essays, prayers, Welcome, descriptions) unless he asks for that specific

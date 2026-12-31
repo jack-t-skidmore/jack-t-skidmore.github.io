@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Why reality looks like satire
-date: 2027-01-04
+date: 2027-01-01
 description: "Jack thinks through why reality is full of almost satirical outcomes, and why organizations don't run more experiments."
 # Hidden until the email goes out. Delete the next three lines to publish.
 exclude: true
@@ -17,15 +17,15 @@ Below I'll share a few thoughts on:
 - How [my work with Eudo](#why-not-more-experiments) is in response to one set of caricatured outcomes.
 - A story about my barber shop’s [unreasonably good customer service](#story-time).
 
-Read whatever sounds interesting! And before we get started, here is a roundup of jackskidmore.com updates:
+Read whatever sounds interesting! And before we get started, here is a roundup of [jackskidmore.com](https://jackskidmore.com/) updates:
 
 - [HERE](https://jackskidmore.com/essays/power-part-1/) is a short piece on why power accumulates and corrupts. This is the first in a series!
 - [HERE](https://jackskidmore.com/prayers/the-poor-in-spirit/) is a prayer about the poor in spirit that I wrote for Crossroads.
 
 ## Real life caricatures
-I recently read Flannery O'Connor's The Violent Bear It Away. It is a strange story about a boy who was kidnapped and raised in the woods to be a prophet and his rebellion where he goes to live with his atheist uncle and his mentally impaired cousin. It sparked so many thoughts that I am working on a full book review. For now, I'll share one thought that outgrew the book review as a taste of what's to come!
+I recently read Flannery O'Connor's *The Violent Bear It Away*. It is a strange story about a boy who was kidnapped and raised in the woods to be a prophet and his rebellion where he goes to live with his atheist uncle and his mentally impaired cousin. It sparked so many thoughts that I am working on a full book review. For now, I'll share one thought that outgrew the book review as a taste of what's to come!
 
-O’Connor famously uses caricatures to make her point. She once said, "To the hard of hearing you shout, and for the almost blind you draw large and startling figures." She does this with her characters in The Violent Bear It Away — an old man so embodies religious zeal he is willing to kidnap children to that end. Or the atheist uncle is so thoroughly rational he suppresses love for his cognitively disabled son, and even uses his son's disability to rationalize an attempt to drown him. One character is so unashamedly capitalist he explains that you should love your neighbor because it will help you get ahead. But his "love" is so instrumental that he celebrates when a customer's wife dies from cancer — one less person to remember.
+O’Connor famously uses caricatures to make her point. She once said, "To the hard of hearing you shout, and for the almost blind you draw large and startling figures." She does this with her characters in *The Violent Bear It Away* — an old man so embodies religious zeal he is willing to kidnap children to that end. Or the atheist uncle is so thoroughly rational he suppresses love for his cognitively disabled son, and even uses his son's disability to rationalize an attempt to drown him. One character is so unashamedly capitalist he explains that you should love your neighbor because it will help you get ahead. But his "love" is so instrumental that he celebrates when a customer's wife dies from cancer — one less person to remember.
 
 Her characters are so fantastic that her critique almost seems aimed at straw men. Very few people think we should kill people with cognitive disabilities, or celebrate when someone's wife dies. But as I sat with this, I started noticing the shadows of her caricatures in real life.
 
